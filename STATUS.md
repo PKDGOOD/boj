@@ -30,3 +30,4 @@
 | [10813](problems/10813) | [공 바꾸기](https://acmicpc.net/problem/10813) | ✅ 해결 | 2026-12-05 |  |
 | [5597](problems/5597) | [과제 안 내신 분..?](https://acmicpc.net/problem/5597) | ✅ 해결 | 2026-12-05 |  |
 | [1110](problems/1110) | [더하기 사이클](https://acmicpc.net/problem/1110) | ✅ 해결 | 2026-12-06 |  |
+| [3052](problems/3052) | [나머지](https://acmicpc.net/problem/3052) | ✅ 해결 | 2026-12-06 |  |
