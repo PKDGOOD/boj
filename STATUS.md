@@ -36,3 +36,4 @@
 | [2420](problems/2420) | [사파리월드](https://acmicpc.net/problem/2420) | ✅ 해결 | 2026-12-08 | 막힘: int 뺄셈 오버플로 (힌트: 극단값 테스트) |
 | [10872](problems/10872) | [팩토리얼](https://acmicpc.net/problem/10872) | ✅ 해결 | 2026-12-08 | 개선: static 변수 없이 반환값으로 재귀 |
 | [4153](problems/4153) | [직각삼각형](https://acmicpc.net/problem/4153) | ✅ 해결 | 2026-12-08 | 개선: 종료 조건 한 곳에서 처리, Math.pow 대신 곱셈 |
+| [11723](problems/11723) | [집합](https://acmicpc.net/problem/11723) | ✅ 해결 | 2026-12-08 | 막힘: 한 줄씩 출력해서 시간 초과 (힌트: 입출력 비용) / 아쉬움(성능): Scanner로 입력 받음, 한 줄에 split 3번 함 / 아쉬움(가독성): m+1번 반복함, 참/거짓을 int로 저장함 |
