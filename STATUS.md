@@ -33,3 +33,4 @@
 | [3052](problems/3052) | [나머지](https://acmicpc.net/problem/3052) | ✅ 해결 | 2026-12-06 |  |
 | [27866](problems/27866) | [문자와 문자열](https://acmicpc.net/problem/27866) | ✅ 해결 | 2026-12-07 |  |
 | [5338](problems/5338) | [마이크로소프트 로고](https://acmicpc.net/problem/5338) | ✅ 해결 | 2026-12-08 |  |
+| [2420](problems/2420) | [사파리월드](https://acmicpc.net/problem/2420) | ✅ 해결 | 2026-12-08 | 막힘: int 뺄셈 오버플로 (힌트: 극단값 테스트) |
