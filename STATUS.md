@@ -38,3 +38,4 @@
 | [4153](problems/4153) | [직각삼각형](https://acmicpc.net/problem/4153) | ✅ 해결 | 2026-12-08 | 개선: 종료 조건 한 곳에서 처리, Math.pow 대신 곱셈 |
 | [11723](problems/11723) | [집합](https://acmicpc.net/problem/11723) | ✅ 해결 | 2026-12-08 | 막힘: 한 줄씩 출력해서 시간 초과 (힌트: 입출력 비용) / 아쉬움(성능): Scanner로 입력 받음, 한 줄에 split 3번 함 / 아쉬움(가독성): m+1번 반복함, 참/거짓을 int로 저장함 |
 | [2743](problems/2743) | [단어 길이 재기](https://acmicpc.net/problem/2743) | ✅ 해결 | 2026-12-09 |  |
+| [2744](problems/2744) | [대소문자 바꾸기](https://acmicpc.net/problem/2744) | ✅ 해결 | 2026-12-09 | 막힘: char에 정수를 더하고 빼면 int가 되어 문자로 안 나옴 (캐스팅 위치) |
