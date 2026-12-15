@@ -47,3 +47,4 @@
 | [2754](problems/2754) | [학점계산](https://acmicpc.net/problem/2754) | ✅ 해결 | 2026-12-15 |  |
 | [15964](problems/15964) | [이상한 기호](https://acmicpc.net/problem/15964) | ✅ 해결 | 2026-12-15 | 막힘: int로 계산해서 큰 입력에서 부분 점수(30점)만 나옴 |
 | [31403](problems/31403) | [A + B - C](https://acmicpc.net/problem/31403) | ✅ 해결 | 2026-12-16 |  |
+| [30802](problems/30802) | [웰컴 키트](https://acmicpc.net/problem/30802) | ✅ 해결 | 2026-12-16 |  |
