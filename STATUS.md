@@ -44,3 +44,4 @@
 | [25304](problems/25304) | [영수증](https://acmicpc.net/problem/25304) | ✅ 해결 | 2026-12-09 |  |
 | [9086](problems/9086) | [문자열](https://acmicpc.net/problem/9086) | ✅ 해결 | 2026-12-12 | 아쉬움(가독성): String 변수에 +=로 두 글자를 이어 붙여 출력함 |
 | [2475](problems/2475) | [검증수](https://acmicpc.net/problem/2475) | ✅ 해결 | 2026-12-13 |  |
+| [2754](problems/2754) | [학점계산](https://acmicpc.net/problem/2754) | ✅ 해결 | 2026-12-15 |  |
