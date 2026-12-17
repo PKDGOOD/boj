@@ -48,3 +48,4 @@
 | [15964](problems/15964) | [이상한 기호](https://acmicpc.net/problem/15964) | ✅ 해결 | 2026-12-15 | 막힘: int로 계산해서 큰 입력에서 부분 점수(30점)만 나옴 |
 | [31403](problems/31403) | [A + B - C](https://acmicpc.net/problem/31403) | ✅ 해결 | 2026-12-16 |  |
 | [30802](problems/30802) | [웰컴 키트](https://acmicpc.net/problem/30802) | ✅ 해결 | 2026-12-16 |  |
+| [1181](problems/1181) | [단어 정렬](https://acmicpc.net/problem/1181) | 💡 참고 | 2026-12-18 | 막힘: set을 list로 바꾸면서 정렬하는 방법을 몰라 검색한 코드를 그대로 사용함 |
