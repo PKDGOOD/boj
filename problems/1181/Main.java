@@ -1,5 +1,4 @@
 import java.util.*;
-import java.util.stream.Collectors;
 
 public class Main {
     public static void main(String[] args) {
@@ -14,10 +13,11 @@ public class Main {
         }
 
         // Set에는 정렬 기능이 없으므로 List로 변경하면서 조건에 맞게 정렬
-        List<String> list = set.stream().sorted(
-            Comparator.comparingInt(String::length)
-                  .thenComparing(Comparator.naturalOrder())
-        ).collect(Collectors.toList());
+        List<String> list = new ArrayList<>(set);
+        list.sort((a,b) -> {
+            if(a.length() != b.length()) return Integer.compare(a.length(), b.length());
+            else return a.compareTo(b);
+        });
 
         for (String item : list) {
             System.out.println(item);
