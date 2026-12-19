@@ -53,3 +53,4 @@
 | [2675](problems/2675) | [문자열 반복](https://acmicpc.net/problem/2675) | ✅ 해결 | 2026-12-18 |  |
 | [10809](problems/10809) | [알파벳 찾기](https://acmicpc.net/problem/10809) | ✅ 해결 | 2026-12-18 |  |
 | [10828](problems/10828) | [스택](https://acmicpc.net/problem/10828) | ✅ 해결 | 2026-12-19 |  |
+| [1978](problems/1978) | [소수 찾기](https://acmicpc.net/problem/1978) | ✅ 해결 | 2026-12-19 |  |
