@@ -56,3 +56,4 @@
 | [1978](problems/1978) | [소수 찾기](https://acmicpc.net/problem/1978) | ✅ 해결 | 2026-12-19 |  |
 | [3003](problems/3003) | [킹, 퀸, 룩, 비숍, 나이트, 폰](https://acmicpc.net/problem/3003) | ✅ 해결 | 2026-12-20 |  |
 | [1264](problems/1264) | [모음의 개수](https://acmicpc.net/problem/1264) | ✅ 해결 | 2026-12-20 |  |
+| [2083](problems/2083) | [럭비 클럽](https://acmicpc.net/problem/2083) | ✅ 해결 | 2026-12-21 |  |
