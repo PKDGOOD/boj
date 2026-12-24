@@ -63,3 +63,4 @@
 | [2751](problems/2751) | [수 정렬하기 2](https://acmicpc.net/problem/2751) | ✅ 해결 | 2026-12-24 | 아쉬움(가독성): 기본 순서 정렬인데도 비교자 람다를 직접 넣음 |
 | [2231](problems/2231) | [분해합](https://acmicpc.net/problem/2231) | ✅ 해결 | 2026-12-25 | 막힘: char를 Integer.valueOf로 변환해 숫자 대신 아스키 값이 더해짐 |
 | [2292](problems/2292) | [벌집](https://acmicpc.net/problem/2292) | ✅ 해결 | 2026-12-25 | 막힘: 엣지케이스 처리를 놓침 |
+| [2798](problems/2798) | [블랙잭](https://acmicpc.net/problem/2798) | ✅ 해결 | 2026-12-25 | 막힘: 첫 합이 M 이하이면 바로 출력하고 종료해서 두 번째 예제에서 틀림 |
