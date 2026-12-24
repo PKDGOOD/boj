@@ -61,3 +61,4 @@
 | [9085](problems/9085) | [더하기](https://acmicpc.net/problem/9085) | ✅ 해결 | 2026-12-22 |  |
 | [10814](problems/10814) | [나이순 정렬](https://acmicpc.net/problem/10814) | ✅ 해결 | 2026-12-24 | 막힘: 내부 클래스를 static 없이 선언해 main에서 객체를 생성하지 못함 |
 | [2751](problems/2751) | [수 정렬하기 2](https://acmicpc.net/problem/2751) | ✅ 해결 | 2026-12-24 | 아쉬움(가독성): 기본 순서 정렬인데도 비교자 람다를 직접 넣음 |
+| [2231](problems/2231) | [분해합](https://acmicpc.net/problem/2231) | ✅ 해결 | 2026-12-25 | 막힘: char를 Integer.valueOf로 변환해 숫자 대신 아스키 값이 더해짐 |
