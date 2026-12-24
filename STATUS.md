@@ -50,6 +50,7 @@
 | [30802](problems/30802) | [웰컴 키트](https://acmicpc.net/problem/30802) | ✅ 해결 | 2026-12-16 |  |
 | [1181](problems/1181) | [단어 정렬](https://acmicpc.net/problem/1181) | 💡 참고 | 2026-12-18 | 막힘: set을 list로 바꾸면서 정렬하는 방법을 몰라 검색한 코드를 그대로 사용함 |
 | | | 💡 참고 | 2026-12-18 | stream 없이 list.sort로 재풀이. 막힘: 비교자 람다에서 int에 compareTo를 호출하고 else를 비워 둬 힌트를 받음 |
+| | | ✅ 해결 | 2026-12-24 | 막힘: Set을 List로 바꾸는 방법과 String 사전순 비교 메서드를 외우지 못함 |
 | [2675](problems/2675) | [문자열 반복](https://acmicpc.net/problem/2675) | ✅ 해결 | 2026-12-18 |  |
 | [10809](problems/10809) | [알파벳 찾기](https://acmicpc.net/problem/10809) | ✅ 해결 | 2026-12-18 |  |
 | [10828](problems/10828) | [스택](https://acmicpc.net/problem/10828) | ✅ 해결 | 2026-12-19 |  |
