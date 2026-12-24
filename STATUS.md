@@ -59,3 +59,4 @@
 | [1264](problems/1264) | [모음의 개수](https://acmicpc.net/problem/1264) | ✅ 해결 | 2026-12-20 |  |
 | [2083](problems/2083) | [럭비 클럽](https://acmicpc.net/problem/2083) | ✅ 해결 | 2026-12-21 |  |
 | [9085](problems/9085) | [더하기](https://acmicpc.net/problem/9085) | ✅ 해결 | 2026-12-22 |  |
+| [10814](problems/10814) | [나이순 정렬](https://acmicpc.net/problem/10814) | ✅ 해결 | 2026-12-24 | 막힘: 내부 클래스를 static 없이 선언해 main에서 객체를 생성하지 못함 |
