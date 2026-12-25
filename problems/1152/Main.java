@@ -2,12 +2,14 @@ import java.util.*;
 
 public class Main {
     public static void main(String[] args) {
-        String txt = new Scanner(System.in).nextLine();
-        String[] arr = txt.split(" ");
-        int i = 0;
-        for(String str : arr) {
-            if(str.length() > 0) i++;
+        Scanner sc = new Scanner(System.in);
+
+        String line = sc.nextLine().trim();
+        int answer = 0;
+        for(String str : line.split(" ")) {
+            if(str.length() > 0) answer++;
         }
-        System.out.print(i);
+
+        System.out.print(answer);
     }
 }
