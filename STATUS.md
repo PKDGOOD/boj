@@ -67,3 +67,4 @@
 | [2798](problems/2798) | [블랙잭](https://acmicpc.net/problem/2798) | ✅ 해결 | 2026-12-25 | 막힘: 첫 합이 M 이하이면 바로 출력하고 종료해서 두 번째 예제에서 틀림 |
 | [11650](problems/11650) | [좌표 정렬하기](https://acmicpc.net/problem/11650) | ✅ 해결 | 2026-12-26 |  |
 | [11651](problems/11651) | [좌표 정렬하기 2](https://acmicpc.net/problem/11651) | ✅ 해결 | 2026-12-26 |  |
+| [2920](problems/2920) | [음계](https://acmicpc.net/problem/2920) | ✅ 해결 | 2026-12-26 | 아쉬움(가독성): 오름차순과 내림차순을 각각 따로 검사함 |
