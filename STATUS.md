@@ -68,3 +68,4 @@
 | [11650](problems/11650) | [좌표 정렬하기](https://acmicpc.net/problem/11650) | ✅ 해결 | 2026-12-26 |  |
 | [11651](problems/11651) | [좌표 정렬하기 2](https://acmicpc.net/problem/11651) | ✅ 해결 | 2026-12-26 |  |
 | [2920](problems/2920) | [음계](https://acmicpc.net/problem/2920) | ✅ 해결 | 2026-12-26 | 아쉬움(가독성): 오름차순과 내림차순을 각각 따로 검사함 |
+| [8958](problems/8958) | [OX퀴즈](https://acmicpc.net/problem/8958) | ✅ 해결 | 2026-12-26 |  |
